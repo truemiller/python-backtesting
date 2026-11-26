@@ -2,12 +2,20 @@
 
 [`BbEmaAtrSl` strategy](../../strategies/bb_ema_atr_stoploss.py). Filters band-touch entries with an EMA and sets stops and targets using ATR.
 
-| Backtest | Selection | Return | Buy & hold | Max drawdown | Closed trades | Win rate |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [ATOM/USDT 5m](atomusdt-5m.py) | Average trade | +14.88% | +18.98% | -10.42% | 232 | 45.69% |
-| [AVAX/USDT 1m](avaxusdt-1m.py) | Total return | -8.61% | -0.26% | -8.64% | 168 | 37.50% |
-| [ETH/USDT 1h](ethusdt-1h.py) | Default parameters | -3.95% | -68.00% | -10.29% | 130 | 30.77% |
-| [ETH/USDT 1h](ethusdt-1h.py) | Sharpe Ratio | +28.61% | -67.82% | -19.17% | 67 | 49.25% |
+| Backtest | Selection | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [ATOM/USDT 5m](atomusdt-5m.py) | Average trade | ![+14.88%](../returns.svg#p1488) | +18.98% | -10.42% | 0.95 | 1.24 | 45.69% | 232 |
+| [AVAX/USDT 1m](avaxusdt-1m.py) | Total return | ![-8.61%](../returns.svg#n861) | -0.26% | -8.64% | -37.03 | 0.30 | 37.50% | 168 |
+| [ETH/USDT 1h](ethusdt-1h.py) | Default parameters | ![-3.95%](../returns.svg#n395) | -68.00% | -10.29% | -0.47 | 0.92 | 30.77% | 130 |
+| [ETH/USDT 1h](ethusdt-1h.py) | Sharpe Ratio | ![+28.61%](../returns.svg#p2861) | -67.82% | -19.17% | 0.82 | 1.36 | 49.25% | 67 |
+
+## Charts
+
+![ATOM/USDT 5m strategy equity, buy and hold, and drawdown](atomusdt-5m.png)
+
+![AVAX/USDT 1m strategy equity, buy and hold, and drawdown](avaxusdt-1m.png)
+
+![ETH/USDT 1h equity and drawdown for default and selected settings, with buy and hold](ethusdt-1h.png)
 
 ## Run details
 

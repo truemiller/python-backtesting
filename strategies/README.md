@@ -1,6 +1,6 @@
 # Strategies
 
-| Strategy | Trading rule | Backtests |
+| Strategy | Trading rule | Backtests and charts |
 | --- | --- | --- |
 | [`BbCross`](bb_cross.py) | Trades outer-band touches and exits on a move through the middle band. | [Results](../backtests/bb-cross/) |
 | [`BbCrossAtr`](bb_cross_atr.py) | Trades outer-band touches with stop distances based on average true range (ATR). | [Results](../backtests/bb_cross_atr/) |

@@ -2,11 +2,19 @@
 
 [`BbEmaSl` strategy](../../strategies/bb_ema_stoploss.py). Filters band-touch entries with an exponential moving average (EMA) and sets a percentage stop.
 
-| Backtest | Selection | Return | Buy & hold | Max drawdown | Closed trades | Win rate |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [ADA/USDT 1m](adausdt-1m.py) | Total return | +15.66% | +59.93% | -8.34% | 630 | 68.89% |
-| [BNB/USDT 1m](bnbusdt-1m.py) | Total return | +14.62% | +36.75% | -5.23% | 470 | 62.13% |
-| [ETH/USDT 1m](ethusdt-1m.py) | Total return | +19.26% | +56.94% | -11.56% | 473 | 64.90% |
+| Backtest | Selection | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [ADA/USDT 1m](adausdt-1m.py) | Total return | ![+15.66%](../returns.svg#p1566) | +59.93% | -8.34% | 2.72 | 1.22 | 68.89% | 630 |
+| [BNB/USDT 1m](bnbusdt-1m.py) | Total return | ![+14.62%](../returns.svg#p1462) | +36.75% | -5.23% | 2.04 | 1.39 | 62.13% | 470 |
+| [ETH/USDT 1m](ethusdt-1m.py) | Total return | ![+19.26%](../returns.svg#p1926) | +56.94% | -11.56% | 0.57 | 1.43 | 64.90% | 473 |
+
+## Charts
+
+![ADA/USDT 1m strategy equity, buy and hold, and drawdown](adausdt-1m.png)
+
+![BNB/USDT 1m strategy equity, buy and hold, and drawdown](bnbusdt-1m.png)
+
+![ETH/USDT 1m strategy equity, buy and hold, and drawdown](ethusdt-1m.png)
 
 ## Run details
 

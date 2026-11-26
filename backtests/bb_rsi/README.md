@@ -2,9 +2,13 @@
 
 [`BbRsi` strategy](../../strategies/bb_rsi.py). Filters band-touch entries with the Relative Strength Index (RSI).
 
-| Backtest | Selection | Return | Buy & hold | Max drawdown | Closed trades | Win rate |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [AVAX/USDT 1m](avaxusdt-1m.py) | Default parameters | -27.20% | +56.87% | -33.46% | 268 | 53.73% |
+| Backtest | Selection | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [AVAX/USDT 1m](avaxusdt-1m.py) | Default parameters | ![-27.20%](../returns.svg#n2720) | +56.87% | -33.46% | -8.99 | 0.69 | 53.73% | 268 |
+
+## Charts
+
+![AVAX/USDT 1m strategy equity, buy and hold, and drawdown](avaxusdt-1m.png)
 
 ## Run details
 

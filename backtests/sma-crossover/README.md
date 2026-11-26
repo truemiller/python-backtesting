@@ -2,9 +2,13 @@
 
 [`SmaCrossover` strategy](../../strategies/sma_crossover.py). Trades crosses between fast and slow simple moving averages.
 
-| Backtest | Selection | Return | Buy & hold | Max drawdown | Closed trades | Win rate |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [ETH/USDT 15m](ethusdt-15m.py) | Win rate | -62.50% | +55.69% | -65.39% | 100 | 25.00% |
+| Backtest | Selection | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [ETH/USDT 15m](ethusdt-15m.py) | Win rate | ![-62.50%](../returns.svg#n6250) | +55.69% | -65.39% | -22.34 | 0.44 | 25.00% | 100 |
+
+## Charts
+
+![ETH/USDT 15m strategy equity, buy and hold, and drawdown](ethusdt-15m.png)
 
 ## Run details
 

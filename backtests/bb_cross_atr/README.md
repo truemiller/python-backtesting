@@ -2,9 +2,13 @@
 
 [`BbCrossAtr` strategy](../../strategies/bb_cross_atr.py). Trades outer-band touches with stop distances based on average true range (ATR).
 
-| Backtest | Selection | Return | Buy & hold | Max drawdown | Closed trades | Win rate |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [AVAX/USDT 1m](avaxusdt-1m.py) | Default parameters | -99.64% | +56.87% | -99.68% | 5,237 | 41.19% |
+| Backtest | Selection | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [AVAX/USDT 1m](avaxusdt-1m.py) | Default parameters | ![-99.64%](../returns.svg#n9964) | +56.87% | -99.68% | -1.03e12 | 0.53 | 41.19% | 5,237 |
+
+## Charts
+
+![AVAX/USDT 1m strategy equity, buy and hold, and drawdown](avaxusdt-1m.png)
 
 ## Run details
 

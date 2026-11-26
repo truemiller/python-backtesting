@@ -2,9 +2,13 @@
 
 [`SmaLookback` strategy](../../strategies/sma_lookback.py). Buys above a 133-bar simple moving average (SMA) when both price lookback rules pass.
 
-| Backtest | Selection | Return | Buy & hold | Max drawdown | Closed trades | Win rate |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| [ETH/USDT 15m](ethusdt-15m.py) | Default parameters | +3.47% | +54.99% | -2.11% | 904 | 42.26% |
+| Backtest | Selection | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [ETH/USDT 15m](ethusdt-15m.py) | Default parameters | ![+3.47%](../returns.svg#p347) | +54.99% | -2.11% | 1.70 | 1.10 | 42.26% | 904 |
+
+## Charts
+
+![ETH/USDT 15m strategy equity, buy and hold, and drawdown](ethusdt-15m.png)
 
 ## Run details
 
