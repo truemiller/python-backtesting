@@ -24,32 +24,22 @@ class SmaLookback(Strategy):
     backShort = 18  # Shorter lookback period for signal calculation
     extreme = -0.005  # Threshold for price increase check
 
-    # Initialize indicators
     def init(self):
-        close = self.data.Close
-        self.sma = SMAIndicator(close=close, window=self.sma, fillna=True)  # 133-period SMA
+        indicator = SMAIndicator(close=self.data.Close.s, window=self.sma)
+        self.trend = self.I(indicator.sma_indicator)
 
-    # Define the logic for each trading step
     def next(self):
-        # Ensure there are at least 36 periods of data to evaluate signals
-        if len(self.data.Close) > 36:
-            # Check if the current price is above the 133-period SMA
-            if self.sma and self.data.Close > self.sma.sma_indicator():
-                # Look back at the price 18 and 36 periods ago
-                buyLookback1 = self.data.Close[-self.backLong]
-                buyLookback2 = self.data.Close[-(self.backLong * 2)]
-                # Check buy signal 1: Price must not have dropped significantly in 18 periods
-                signalBuy1 = ((self.data.Close / buyLookback1) - 1) > self.extreme
-                # Check buy signal 2: Current price must be higher than 36 periods ago
-                signalBuy2 = self.data.Close > buyLookback2
+        closes = self.data.Close
+        if self.position or len(closes) <= self.backLong * 2:
+            return
 
-            # If there's no open position and both buy signals are triggered
-            if not self.position:
-                if signalBuy1 and signalBuy2:
-                    # Place a buy order with TP at 0.75% and SL at 0.5%
-                    self.buy(
-                        size=1,
-                        tp=self.data.Close * 1.0075,  # Take profit at 0.75% gain
-                        sl=self.data.Close * 0.995,  # Stop loss at 0.5% loss
-                    )
+        close = closes[-1]
+        recent_close = closes[-1 - self.backLong]
+        earlier_close = closes[-1 - 2 * self.backLong]
+        if (
+            close > self.trend[-1]
+            and close / recent_close - 1 > self.extreme
+            and close > earlier_close
+        ):
+            self.buy(size=1, tp=close * 1.0075, sl=close * 0.995)
 

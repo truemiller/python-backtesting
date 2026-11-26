@@ -24,7 +24,7 @@ This strategy combines Bollinger Bands and RSI to generate buy and sell signals 
 - Trade Exit:
   - Long positions are closed if a sell signal occurs, and short positions are closed if a buy signal occurs.
 
-The strategy is backtested using AVAX/USDT 1-minute data, and Bollinger Band and RSI lengths are optimized for return.
+The example uses AVAX/USDT 1-minute data with the default parameters.
 """
 
 # Define the custom strategy

@@ -1,18 +1,19 @@
-[tool.poetry]
+[project]
 name = "backtests"
 version = "0.1.0"
 description = "Backtesting.py strategies"
-authors = ["truemiller <josh@truemiller.com>"]
+authors = [{name = "truemiller", email = "josh@truemiller.com"}]
 readme = "README.md"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "backtesting==0.6.6",
+    "pandas==3.1.1",
+    "ta==0.11.0",
+]
 
-[tool.poetry.dependencies]
-python = "^3.10"
-Backtesting = "^0.3.3"
-ta = "^0.11.0"
-pandas = "^2.2.3"
-seaborn = "^0.13.2"
-
+[tool.poetry]
+package-mode = false
 
 [build-system]
-requires = ["poetry-core"]
+requires = ["poetry-core==2.5.0"]
 build-backend = "poetry.core.masonry.api"

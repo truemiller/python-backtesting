@@ -75,20 +75,24 @@ class BbEmaAtrSl(Strategy):
         bearishFilter = self.data.Close < self.emaL
 
         # If no position is currently open, look for opportunities to enter
-        if not self.position:
+        atr = self.atrI[-1]
+        if not self.position and atr > 0:
+            close = self.data.Close[-1]
+            stop = atr * self.atrMult
+            target = atr * (self.atrMult + self.atrMultMult)
             # Sell signal: Upper Bollinger Band hit and below EMA (bearish trend)
             if signalSell and bearishFilter:
                 self.sell(
                     size=0.5,  # Use 50% of available capital
-                    sl=self.data.Close + (self.atrI * self.atrMult),  # Stop-loss based on ATR
-                    tp=self.data.Close - (self.atrI * (self.atrMult + self.atrMultMult)),  # Take-profit based on ATR
+                    sl=close + stop,
+                    tp=close - target,
                 )
             # Buy signal: Lower Bollinger Band hit and above EMA (bullish trend)
             elif signalBuy and bullishFilter:
                 self.buy(
                     size=0.5,  # Use 50% of available capital
-                    sl=self.data.Close - (self.atrI * self.atrMult),  # Stop-loss based on ATR
-                    tp=self.data.Close + (self.atrI * (self.atrMult + self.atrMultMult)),  # Take-profit based on ATR
+                    sl=close - stop,
+                    tp=close + target,
                 )
 
         # Uncomment the below block to close positions based on opposite signals

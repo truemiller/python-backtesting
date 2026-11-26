@@ -1,7 +1,4 @@
-import pandas as pd
-
-from backtesting import Backtest, Strategy
-from backtesting.lib import plot_heatmaps
+from backtesting import Strategy
 
 from ta.volatility import BollingerBands, AverageTrueRange
 
@@ -26,7 +23,7 @@ This strategy uses Bollinger Bands (BB) and Average True Range (ATR) to generate
   - Long positions are closed if a sell signal occurs.
   - Short positions are closed if a buy signal occurs.
 
-The strategy is backtested using AVAX/USDT 1-minute data, and the Bollinger Band and ATR lengths are optimized for return.
+The example uses AVAX/USDT 1-minute data with the default parameters.
 """
 
 # Define the custom strategy
@@ -55,12 +52,15 @@ class BbCrossAtr(Strategy):
 
         # If no current position, check for new buy or sell opportunities
         if not self.position:
+            atr = self.atrI[-1]
+            if atr <= 0:
+                return
             if signalSell:
                 # Open a short position with ATR-based stop-loss
-                self.sell(sl=self.data.Close + (self.atrI * self.atrMult))
+                self.sell(sl=self.data.Close[-1] + atr * self.atrMult)
             elif signalBuy:
                 # Open a long position with ATR-based stop-loss
-                self.buy(sl=self.data.Close - (self.atrI * self.atrMult))
+                self.buy(sl=self.data.Close[-1] - atr * self.atrMult)
         # If already in a position, check if it needs to be closed
         else:
             if self.position.is_long and signalSell:

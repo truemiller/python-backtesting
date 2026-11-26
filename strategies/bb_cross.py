@@ -19,7 +19,7 @@ This strategy utilizes Bollinger Bands to generate buy and sell signals based on
   - Long positions are closed if the price falls below the middle Bollinger Band.
   - Short positions are closed if the price rises above the middle Bollinger Band.
 
-The strategy is backtested using AVAX/USDT 1-minute data, and the Bollinger Band length is optimized to maximize return.
+The example uses ADA/USDT 1-minute data with the default parameters.
 """
 
 # Define the custom strategy
