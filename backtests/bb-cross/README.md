@@ -4,7 +4,7 @@
 
 | Backtest | Selection | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ADA/USDT 1m](adausdt-1m.py) | Default parameters | ![-85.23%](../returns.svg#n8523) | +59.09% | -85.36% | -1.51e6 | 0.54 | 38.54% | 8,785 |
+| [ADA/USDT 1m](adausdt-1m.py) | Default parameters | ![-85.23%](../returns/n8523.svg) | +59.09% | -85.36% | -1.51e6 | 0.54 | 38.54% | 8,785 |
 
 ## Charts
 

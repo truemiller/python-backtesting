@@ -4,7 +4,7 @@
 
 | Backtest | Selection | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [AVAX/USDT 1m](avaxusdt-1m.py) | Default parameters | ![-27.20%](../returns.svg#n2720) | +56.87% | -33.46% | -8.99 | 0.69 | 53.73% | 268 |
+| [AVAX/USDT 1m](avaxusdt-1m.py) | Default parameters | ![-27.20%](../returns/n2720.svg) | +56.87% | -33.46% | -8.99 | 0.69 | 53.73% | 268 |
 
 ## Charts
 

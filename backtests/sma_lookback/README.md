@@ -4,7 +4,7 @@
 
 | Backtest | Selection | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ETH/USDT 15m](ethusdt-15m.py) | Default parameters | ![+3.47%](../returns.svg#p347) | +54.99% | -2.11% | 1.70 | 1.10 | 42.26% | 904 |
+| [ETH/USDT 15m](ethusdt-15m.py) | Default parameters | ![+3.47%](../returns/p347.svg) | +54.99% | -2.11% | 1.70 | 1.10 | 42.26% | 904 |
 
 ## Charts
 

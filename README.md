@@ -10,17 +10,17 @@ Return shading uses a single scale centred at zero. Gains and losses of the same
 
 | Strategy source | Backtest script and results | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [`BbCross`](strategies/bb_cross.py) | [ADA/USDT 1m](backtests/bb-cross/adausdt-1m.py) ([results](backtests/bb-cross/)) | ![-85.23%](backtests/returns.svg#n8523) | +59.09% | -85.36% | -1.51e6 | 0.54 | 38.54% | 8,785 |
-| [`BbCrossAtr`](strategies/bb_cross_atr.py) | [AVAX/USDT 1m](backtests/bb_cross_atr/avaxusdt-1m.py) ([results](backtests/bb_cross_atr/)) | ![-99.64%](backtests/returns.svg#n9964) | +56.87% | -99.68% | -1.03e12 | 0.53 | 41.19% | 5,237 |
-| [`BbRsi`](strategies/bb_rsi.py) | [AVAX/USDT 1m](backtests/bb_rsi/avaxusdt-1m.py) ([results](backtests/bb_rsi/)) | ![-27.20%](backtests/returns.svg#n2720) | +56.87% | -33.46% | -8.99 | 0.69 | 53.73% | 268 |
-| [`SmaLookback`](strategies/sma_lookback.py) | [ETH/USDT 15m](backtests/sma_lookback/ethusdt-15m.py) ([results](backtests/sma_lookback/)) | ![+3.47%](backtests/returns.svg#p347) | +54.99% | -2.11% | 1.70 | 1.10 | 42.26% | 904 |
-| [`SmaCrossover`](strategies/sma_crossover.py) | [ETH/USDT 15m](backtests/sma-crossover/ethusdt-15m.py) ([results](backtests/sma-crossover/)) | ![-62.50%](backtests/returns.svg#n6250) | +55.69% | -65.39% | -22.34 | 0.44 | 25.00% | 100 |
-| [`BbEmaSl`](strategies/bb_ema_stoploss.py) | [ADA/USDT 1m](backtests/bb_ema_stoploss/adausdt-1m.py) ([results](backtests/bb_ema_stoploss/)) | ![+15.66%](backtests/returns.svg#p1566) | +59.93% | -8.34% | 2.72 | 1.22 | 68.89% | 630 |
-| [`BbEmaSl`](strategies/bb_ema_stoploss.py) | [BNB/USDT 1m](backtests/bb_ema_stoploss/bnbusdt-1m.py) ([results](backtests/bb_ema_stoploss/)) | ![+14.62%](backtests/returns.svg#p1462) | +36.75% | -5.23% | 2.04 | 1.39 | 62.13% | 470 |
-| [`BbEmaSl`](strategies/bb_ema_stoploss.py) | [ETH/USDT 1m](backtests/bb_ema_stoploss/ethusdt-1m.py) ([results](backtests/bb_ema_stoploss/)) | ![+19.26%](backtests/returns.svg#p1926) | +56.94% | -11.56% | 0.57 | 1.43 | 64.90% | 473 |
-| [`BbEmaAtrSl`](strategies/bb_ema_atr_stoploss.py) | [ATOM/USDT 5m](backtests/bb_ema_atr_stoploss/atomusdt-5m.py) ([results](backtests/bb_ema_atr_stoploss/)) | ![+14.88%](backtests/returns.svg#p1488) | +18.98% | -10.42% | 0.95 | 1.24 | 45.69% | 232 |
-| [`BbEmaAtrSl`](strategies/bb_ema_atr_stoploss.py) | [AVAX/USDT 1m](backtests/bb_ema_atr_stoploss/avaxusdt-1m.py) ([results](backtests/bb_ema_atr_stoploss/)) | ![-8.61%](backtests/returns.svg#n861) | -0.26% | -8.64% | -37.03 | 0.30 | 37.50% | 168 |
-| [`BbEmaAtrSl`](strategies/bb_ema_atr_stoploss.py) | [ETH/USDT 1h](backtests/bb_ema_atr_stoploss/ethusdt-1h.py) ([results](backtests/bb_ema_atr_stoploss/)) | ![+28.61%](backtests/returns.svg#p2861) | -67.82% | -19.17% | 0.82 | 1.36 | 49.25% | 67 |
+| [`BbCross`](strategies/bb_cross.py) | [ADA/USDT 1m](backtests/bb-cross/adausdt-1m.py) ([results](backtests/bb-cross/)) | ![-85.23%](backtests/returns/n8523.svg) | +59.09% | -85.36% | -1.51e6 | 0.54 | 38.54% | 8,785 |
+| [`BbCrossAtr`](strategies/bb_cross_atr.py) | [AVAX/USDT 1m](backtests/bb_cross_atr/avaxusdt-1m.py) ([results](backtests/bb_cross_atr/)) | ![-99.64%](backtests/returns/n9964.svg) | +56.87% | -99.68% | -1.03e12 | 0.53 | 41.19% | 5,237 |
+| [`BbRsi`](strategies/bb_rsi.py) | [AVAX/USDT 1m](backtests/bb_rsi/avaxusdt-1m.py) ([results](backtests/bb_rsi/)) | ![-27.20%](backtests/returns/n2720.svg) | +56.87% | -33.46% | -8.99 | 0.69 | 53.73% | 268 |
+| [`SmaLookback`](strategies/sma_lookback.py) | [ETH/USDT 15m](backtests/sma_lookback/ethusdt-15m.py) ([results](backtests/sma_lookback/)) | ![+3.47%](backtests/returns/p347.svg) | +54.99% | -2.11% | 1.70 | 1.10 | 42.26% | 904 |
+| [`SmaCrossover`](strategies/sma_crossover.py) | [ETH/USDT 15m](backtests/sma-crossover/ethusdt-15m.py) ([results](backtests/sma-crossover/)) | ![-62.50%](backtests/returns/n6250.svg) | +55.69% | -65.39% | -22.34 | 0.44 | 25.00% | 100 |
+| [`BbEmaSl`](strategies/bb_ema_stoploss.py) | [ADA/USDT 1m](backtests/bb_ema_stoploss/adausdt-1m.py) ([results](backtests/bb_ema_stoploss/)) | ![+15.66%](backtests/returns/p1566.svg) | +59.93% | -8.34% | 2.72 | 1.22 | 68.89% | 630 |
+| [`BbEmaSl`](strategies/bb_ema_stoploss.py) | [BNB/USDT 1m](backtests/bb_ema_stoploss/bnbusdt-1m.py) ([results](backtests/bb_ema_stoploss/)) | ![+14.62%](backtests/returns/p1462.svg) | +36.75% | -5.23% | 2.04 | 1.39 | 62.13% | 470 |
+| [`BbEmaSl`](strategies/bb_ema_stoploss.py) | [ETH/USDT 1m](backtests/bb_ema_stoploss/ethusdt-1m.py) ([results](backtests/bb_ema_stoploss/)) | ![+19.26%](backtests/returns/p1926.svg) | +56.94% | -11.56% | 0.57 | 1.43 | 64.90% | 473 |
+| [`BbEmaAtrSl`](strategies/bb_ema_atr_stoploss.py) | [ATOM/USDT 5m](backtests/bb_ema_atr_stoploss/atomusdt-5m.py) ([results](backtests/bb_ema_atr_stoploss/)) | ![+14.88%](backtests/returns/p1488.svg) | +18.98% | -10.42% | 0.95 | 1.24 | 45.69% | 232 |
+| [`BbEmaAtrSl`](strategies/bb_ema_atr_stoploss.py) | [AVAX/USDT 1m](backtests/bb_ema_atr_stoploss/avaxusdt-1m.py) ([results](backtests/bb_ema_atr_stoploss/)) | ![-8.61%](backtests/returns/n861.svg) | -0.26% | -8.64% | -37.03 | 0.30 | 37.50% | 168 |
+| [`BbEmaAtrSl`](strategies/bb_ema_atr_stoploss.py) | [ETH/USDT 1h](backtests/bb_ema_atr_stoploss/ethusdt-1h.py) ([results](backtests/bb_ema_atr_stoploss/)) | ![+28.61%](backtests/returns/p2861.svg) | -67.82% | -19.17% | 0.82 | 1.36 | 49.25% | 67 |
 
 Each results link opens the strategy's charts and run details. The table shows the selected settings for scripts with a parameter grid, and the defaults for the others. The [ETH hourly report](backtests/bb_ema_atr_stoploss/) compares both settings.
 

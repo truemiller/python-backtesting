@@ -4,7 +4,7 @@
 
 | Backtest | Selection | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ETH/USDT 15m](ethusdt-15m.py) | Win rate | ![-62.50%](../returns.svg#n6250) | +55.69% | -65.39% | -22.34 | 0.44 | 25.00% | 100 |
+| [ETH/USDT 15m](ethusdt-15m.py) | Win rate | ![-62.50%](../returns/n6250.svg) | +55.69% | -65.39% | -22.34 | 0.44 | 25.00% | 100 |
 
 ## Charts
 
