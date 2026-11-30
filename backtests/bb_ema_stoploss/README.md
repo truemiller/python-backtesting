@@ -4,9 +4,9 @@
 
 | Backtest | Selection | Return | Buy & hold | Max drawdown | Sharpe | Profit factor | Win rate | Closed trades |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [ADA/USDT 1m](adausdt-1m.py) | Total return | ![+15.66%](../returns.svg#p1566) | +59.93% | -8.34% | 2.72 | 1.22 | 68.89% | 630 |
-| [BNB/USDT 1m](bnbusdt-1m.py) | Total return | ![+14.62%](../returns.svg#p1462) | +36.75% | -5.23% | 2.04 | 1.39 | 62.13% | 470 |
-| [ETH/USDT 1m](ethusdt-1m.py) | Total return | ![+19.26%](../returns.svg#p1926) | +56.94% | -11.56% | 0.57 | 1.43 | 64.90% | 473 |
+| [ADA/USDT 1m](adausdt-1m.py) | Total return | ![+15.66%](../returns/p1566.svg) | +59.93% | -8.34% | 2.72 | 1.22 | 68.89% | 630 |
+| [BNB/USDT 1m](bnbusdt-1m.py) | Total return | ![+14.62%](../returns/p1462.svg) | +36.75% | -5.23% | 2.04 | 1.39 | 62.13% | 470 |
+| [ETH/USDT 1m](ethusdt-1m.py) | Total return | ![+19.26%](../returns/p1926.svg) | +56.94% | -11.56% | 0.57 | 1.43 | 64.90% | 473 |
 
 ## Charts
 
